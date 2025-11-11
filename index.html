@@ -1,0 +1,2695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department Exhibition - Showcasing Innovation and Excellence</title>
+    <meta name="description" content="Explore our department's latest events, innovative projects, and talented team members. Discover the cutting-edge work happening in our community.">
+    <meta property="og:title" content="Department Exhibition - Showcasing Innovation and Excellence">
+    <meta property="og:description" content="Explore our department's latest events, innovative projects, and talented team members.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Department Exhibition">
+    <meta name="twitter:description" content="Explore our department's latest events, innovative projects, and talented team members.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Variables */
+        :root {
+            /* Colors */
+            --primary-color: #3b82f6;
+            --primary-hover: #2563eb;
+            --secondary-color: #8b5cf6;
+            --accent-color: #ec4899;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --error-color: #ef4444;
+            
+            /* Light theme colors */
+            --bg-color: #ffffff;
+            --bg-secondary: #f8fafc;
+            --bg-tertiary: #f1f5f9;
+            --text-color: #1e293b;
+            --text-secondary: #64748b;
+            --text-tertiary: #94a3b8;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            
+            /* Typography */
+            --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+            --font-size-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
+            --font-size-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+            --font-size-lg: clamp(1.125rem, 1rem + 0.625vw, 1.25rem);
+            --font-size-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+            --font-size-2xl: clamp(1.5rem, 1.3rem + 1vw, 1.875rem);
+            --font-size-3xl: clamp(1.875rem, 1.6rem + 1.375vw, 2.25rem);
+            --font-size-4xl: clamp(2.25rem, 1.9rem + 1.75vw, 3rem);
+            --font-size-5xl: clamp(3rem, 2.5rem + 2.5vw, 4rem);
+            
+            /* Spacing */
+            --spacing-xs: 0.25rem;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 1rem;
+            --spacing-lg: 1.5rem;
+            --spacing-xl: 2rem;
+            --spacing-2xl: 3rem;
+            --spacing-3xl: 4rem;
+            --spacing-4xl: 6rem;
+            
+            /* Border radius */
+            --radius-sm: 0.25rem;
+            --radius-md: 0.375rem;
+            --radius-lg: 0.5rem;
+            --radius-xl: 0.75rem;
+            --radius-2xl: 1rem;
+            --radius-full: 9999px;
+            
+            /* Transitions */
+            --transition-fast: 150ms ease;
+            --transition-normal: 300ms ease;
+            --transition-slow: 500ms ease;
+        }
+        
+        /* Dark theme */
+        [data-theme="dark"] {
+            --bg-color: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-tertiary: #334155;
+            --text-color: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-tertiary: #94a3b8;
+            --border-color: #334155;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Reset and base styles */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-family);
+            font-size: var(--font-size-base);
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            transition: color var(--transition-normal), background-color var(--transition-normal);
+        }
+        
+        /* Skip to content link */
+        .skip-to-content {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-color);
+            color: white;
+            padding: 8px;
+            z-index: 100;
+            border-radius: 0 0 var(--radius-md) 0;
+        }
+        
+        .skip-to-content:focus {
+            top: 0;
+        }
+        
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        h1 {
+            font-size: var(--font-size-5xl);
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: var(--font-size-4xl);
+        }
+        
+        h3 {
+            font-size: var(--font-size-3xl);
+        }
+        
+        h4 {
+            font-size: var(--font-size-2xl);
+        }
+        
+        p {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+        
+        a:hover {
+            color: var(--primary-hover);
+        }
+        
+        /* Utility classes */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-sm) var(--spacing-lg);
+            font-weight: 500;
+            font-size: var(--font-size-sm);
+            border-radius: var(--radius-md);
+            border: none;
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            text-decoration: none;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+        }
+        
+        .btn-secondary {
+            background-color: var(--bg-tertiary);
+            color: var(--text-color);
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--border-color);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 1px solid var(--primary-color);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .card {
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            overflow: hidden;
+            transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+        }
+        
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            font-size: var(--font-size-xs);
+            font-weight: 500;
+            border-radius: var(--radius-full);
+            background-color: var(--bg-tertiary);
+            color: var(--text-secondary);
+        }
+        
+        .badge-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .badge-secondary {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+        
+        .badge-accent {
+            background-color: var(--accent-color);
+            color: white;
+        }
+        
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background-color: var(--bg-color);
+            border-bottom: 1px solid var(--border-color);
+            transition: all var(--transition-normal);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--spacing-md) 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            color: var(--text-color);
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            margin-right: var(--spacing-sm);
+            background-color: var(--primary-color);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .nav {
+            display: flex;
+            gap: var(--spacing-xl);
+        }
+        
+        .nav-link {
+            color: var(--text-secondary);
+            font-weight: 500;
+            position: relative;
+            transition: color var(--transition-fast);
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: var(--primary-color);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-color);
+            transition: width var(--transition-normal);
+        }
+        
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+        
+        .theme-toggle {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-secondary);
+            font-size: var(--font-size-lg);
+            padding: var(--spacing-sm);
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+        }
+        
+        .theme-toggle:hover {
+            background-color: var(--bg-tertiary);
+            color: var(--primary-color);
+        }
+        
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-secondary);
+            font-size: var(--font-size-xl);
+            padding: var(--spacing-sm);
+            border-radius: var(--radius-md);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: var(--spacing-4xl) 0;
+            background: linear-gradient(135deg, var(--bg-color) 0%, var(--bg-secondary) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://picsum.photos/seed/education-campus/1920/800.jpg') center/cover;
+            opacity: 0.1;
+            z-index: -1;
+        }
+        
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            align-items: center;
+        }
+        
+        .hero-text h1 {
+            margin-bottom: var(--spacing-lg);
+            line-height: 1.2;
+        }
+        
+        .hero-text p {
+            font-size: var(--font-size-lg);
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-md);
+            flex-wrap: wrap;
+        }
+        
+        .hero-image {
+            position: relative;
+            border-radius: var(--radius-2xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            height: 400px;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Featured Section */
+        .featured {
+            padding: var(--spacing-4xl) 0;
+            background-color: var(--bg-secondary);
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-3xl);
+        }
+        
+        .section-header h2 {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .section-header p {
+            font-size: var(--font-size-lg);
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .featured-carousel {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius-xl);
+        }
+        
+        .carousel-container {
+            display: flex;
+            transition: transform var(--transition-slow);
+        }
+        
+        .carousel-item {
+            min-width: 100%;
+            padding: var(--spacing-xl);
+            background-color: var(--bg-color);
+            border-radius: var(--radius-xl);
+        }
+        
+        .carousel-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+        
+        .carousel-text h3 {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .carousel-text p {
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .carousel-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            height: 300px;
+        }
+        
+        .carousel-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .carousel-controls {
+            position: absolute;
+            bottom: var(--spacing-lg);
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+        
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: var(--radius-full);
+            background-color: var(--bg-tertiary);
+            cursor: pointer;
+            transition: background-color var(--transition-fast);
+        }
+        
+        .carousel-dot.active {
+            background-color: var(--primary-color);
+        }
+        
+        /* Events Section */
+        .events {
+            padding: var(--spacing-4xl) 0;
+        }
+        
+        .events-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-xl);
+            justify-content: center;
+        }
+        
+        .filter-btn {
+            padding: var(--spacing-xs) var(--spacing-md);
+            border-radius: var(--radius-full);
+            background-color: var(--bg-secondary);
+            color: var(--text-secondary);
+            border: 1px solid var(--border-color);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+        
+        .filter-btn:hover {
+            background-color: var(--bg-tertiary);
+        }
+        
+        .filter-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+        
+        .events-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--spacing-xl);
+        }
+        
+        .event-card {
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+        }
+        
+        .event-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .event-image {
+            height: 180px;
+            overflow: hidden;
+        }
+        
+        .event-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-slow);
+        }
+        
+        .event-card:hover .event-image img {
+            transform: scale(1.05);
+        }
+        
+        .event-content {
+            padding: var(--spacing-lg);
+        }
+        
+        .event-date {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            color: var(--text-secondary);
+            font-size: var(--font-size-sm);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .event-title {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .event-description {
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-md);
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .event-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .event-tags {
+            display: flex;
+            gap: var(--spacing-xs);
+            flex-wrap: wrap;
+        }
+        
+        /* Projects Section */
+        .projects {
+            padding: var(--spacing-4xl) 0;
+            background-color: var(--bg-secondary);
+        }
+        
+        .projects-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--spacing-xl);
+            flex-wrap: wrap;
+            gap: var(--spacing-md);
+        }
+        
+        .projects-filters {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+        }
+        
+        .projects-sort {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--spacing-xl);
+        }
+        
+        .project-card {
+            background-color: var(--bg-color);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+            cursor: pointer;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .project-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-slow);
+        }
+        
+        .project-card:hover .project-image img {
+            transform: scale(1.05);
+        }
+        
+        .project-content {
+            padding: var(--spacing-lg);
+        }
+        
+        .project-title {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-description {
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-md);
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .project-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .project-tags {
+            display: flex;
+            gap: var(--spacing-xs);
+            flex-wrap: wrap;
+        }
+        
+        /* Team Section */
+        .team {
+            padding: var(--spacing-4xl) 0;
+        }
+        
+        .team-filters {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-xl);
+            flex-wrap: wrap;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: var(--spacing-xl);
+        }
+        
+        .team-member {
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+            cursor: pointer;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .member-photo {
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .member-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-slow);
+        }
+        
+        .team-member:hover .member-photo img {
+            transform: scale(1.05);
+        }
+        
+        .member-info {
+            padding: var(--spacing-lg);
+            text-align: center;
+        }
+        
+        .member-name {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .member-role {
+            color: var(--primary-color);
+            font-weight: 500;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .member-bio {
+            color: var(--text-secondary);
+            font-size: var(--font-size-sm);
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: var(--spacing-4xl) 0;
+            background-color: var(--bg-secondary);
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-xl);
+        }
+        
+        .contact-item {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+        
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h3 {
+            margin-bottom: var(--spacing-xs);
+            font-size: var(--font-size-lg);
+        }
+        
+        .contact-details p {
+            color: var(--text-secondary);
+        }
+        
+        .contact-form {
+            background-color: var(--bg-color);
+            padding: var(--spacing-2xl);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .form-group {
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: var(--spacing-xs);
+            font-weight: 500;
+        }
+        
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: var(--spacing-sm) var(--spacing-md);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: inherit;
+            font-size: var(--font-size-base);
+            transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+        }
+        
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+        
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-error {
+            color: var(--error-color);
+            font-size: var(--font-size-sm);
+            margin-top: var(--spacing-xs);
+        }
+        
+        .honeypot {
+            display: none;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--bg-tertiary);
+            padding: var(--spacing-3xl) 0 var(--spacing-xl);
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .footer-section h3 {
+            margin-bottom: var(--spacing-md);
+            font-size: var(--font-size-lg);
+        }
+        
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+        }
+        
+        .footer-link {
+            color: var(--text-secondary);
+            transition: color var(--transition-fast);
+        }
+        
+        .footer-link:hover {
+            color: var(--primary-color);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            transition: all var(--transition-fast);
+        }
+        
+        .social-link:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+        
+        .newsletter-input {
+            flex: 1;
+            padding: var(--spacing-sm) var(--spacing-md);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+        
+        .footer-bottom {
+            padding-top: var(--spacing-xl);
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--spacing-md);
+        }
+        
+        .copyright {
+            color: var(--text-secondary);
+        }
+        
+        /* Modal */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 100;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--transition-normal), visibility var(--transition-normal);
+        }
+        
+        .modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .modal-content {
+            background-color: var(--bg-color);
+            border-radius: var(--radius-xl);
+            max-width: 800px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: var(--shadow-xl);
+            transform: scale(0.9);
+            transition: transform var(--transition-normal);
+        }
+        
+        .modal.active .modal-content {
+            transform: scale(1);
+        }
+        
+        .modal-header {
+            padding: var(--spacing-xl);
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-title {
+            font-size: var(--font-size-2xl);
+        }
+        
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: var(--font-size-xl);
+            cursor: pointer;
+            color: var(--text-secondary);
+            padding: var(--spacing-sm);
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+        }
+        
+        .modal-close:hover {
+            background-color: var(--bg-tertiary);
+            color: var(--text-color);
+        }
+        
+        .modal-body {
+            padding: var(--spacing-xl);
+        }
+        
+        /* Project Detail Modal */
+        .project-detail {
+            display: grid;
+            gap: var(--spacing-xl);
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+        }
+        
+        .gallery-item {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            height: 200px;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .project-info {
+            display: grid;
+            gap: var(--spacing-md);
+        }
+        
+        .project-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-md);
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            color: var(--text-secondary);
+        }
+        
+        .project-team {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: var(--spacing-md);
+        }
+        
+        .team-member-small {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+        
+        .team-member-small img {
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-full);
+            object-fit: cover;
+        }
+        
+        /* Team Member Modal */
+        .member-detail {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: var(--spacing-xl);
+        }
+        
+        .member-photo-large {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            height: 400px;
+        }
+        
+        .member-photo-large img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .member-info-detail {
+            display: grid;
+            gap: var(--spacing-md);
+        }
+        
+        .member-bio-full {
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        
+        .member-contact {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+        }
+        
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+        
+        .member-social {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+        
+        .member-social a {
+            width: 36px;
+            height: 36px;
+            background-color: var(--bg-tertiary);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            transition: all var(--transition-fast);
+        }
+        
+        .member-social a:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .member-publications {
+            margin-top: var(--spacing-lg);
+        }
+        
+        .publication-list {
+            display: grid;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+        
+        .publication-item {
+            padding: var(--spacing-md);
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-md);
+        }
+        
+        .publication-title {
+            font-weight: 500;
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .publication-authors {
+            color: var(--text-secondary);
+            font-size: var(--font-size-sm);
+        }
+        
+        /* Event Detail Modal */
+        .event-detail {
+            display: grid;
+            gap: var(--spacing-xl);
+        }
+        
+        .event-header {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+        }
+        
+        .event-image-large {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            height: 300px;
+        }
+        
+        .event-image-large img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .event-info {
+            display: grid;
+            gap: var(--spacing-md);
+        }
+        
+        .event-datetime {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            color: var(--text-secondary);
+        }
+        
+        .event-location {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            color: var(--text-secondary);
+        }
+        
+        .event-description-full {
+            line-height: 1.7;
+        }
+        
+        .event-agenda {
+            margin-top: var(--spacing-lg);
+        }
+        
+        .agenda-list {
+            display: grid;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+        
+        .agenda-item {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            gap: var(--spacing-md);
+            padding: var(--spacing-md);
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-md);
+        }
+        
+        .agenda-time {
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+        
+        .event-speakers {
+            margin-top: var(--spacing-lg);
+        }
+        
+        .speakers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+        
+        .speaker-card {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-md);
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-md);
+        }
+        
+        .speaker-photo {
+            width: 50px;
+            height: 50px;
+            border-radius: var(--radius-full);
+            overflow: hidden;
+        }
+        
+        .speaker-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .speaker-info {
+            flex: 1;
+        }
+        
+        .speaker-name {
+            font-weight: 500;
+        }
+        
+        .speaker-title {
+            font-size: var(--font-size-sm);
+            color: var(--text-secondary);
+        }
+        
+        .event-resources {
+            margin-top: var(--spacing-lg);
+        }
+        
+        .resources-list {
+            display: grid;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-md);
+        }
+        
+        .resource-item {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-md);
+        }
+        
+        .resource-item:hover {
+            background-color: var(--bg-tertiary);
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-text {
+                order: 2;
+            }
+            
+            .hero-image {
+                order: 1;
+                height: 300px;
+            }
+            
+            .carousel-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .event-header {
+                grid-template-columns: 1fr;
+            }
+            
+            .member-detail {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav {
+                display: none;
+            }
+            
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            .hero {
+                padding: var(--spacing-2xl) 0;
+            }
+            
+            .section-header h2 {
+                font-size: var(--font-size-3xl);
+            }
+            
+            .projects-controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .agenda-item {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        
+        /* Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to content</a>
+    
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <div class="logo">
+                    <div class="logo-icon">ED</div>
+                    <span>Education Department</span>
+                </div>
+                
+                <nav class="nav">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#events" class="nav-link">Events</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#team" class="nav-link">Team</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                        ☰
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content fade-in">
+                    <div class="hero-text">
+                        <h1>Excellence in Education</h1>
+                        <p>Empowering minds, shaping futures through innovative teaching and learning experiences.</p>
+                        <div class="hero-buttons">
+                            <a href="#events" class="btn btn-primary">Explore Events</a>
+                            <a href="#projects" class="btn btn-outline">View Projects</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://picsum.photos/seed/education-classroom/600/400.jpg" alt="Education Department">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Featured Section -->
+        <section class="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Highlights</h2>
+                    <p>Discover the most exciting developments and achievements from our education department</p>
+                </div>
+                
+                <div class="featured-carousel">
+                    <div class="carousel-container" id="carousel-container">
+                        <div class="carousel-item">
+                            <div class="carousel-content">
+                                <div class="carousel-text">
+                                    <h3>Annual Education Symposium</h3>
+                                    <p>Join us for our flagship event showcasing innovative teaching methods and educational research.</p>
+                                    <p>Date: June 15-17, 2023</p>
+                                    <a href="#" class="btn btn-primary">Learn More</a>
+                                </div>
+                                <div class="carousel-image">
+                                    <img src="https://picsum.photos/seed/education-symposium/600/300.jpg" alt="Education Symposium">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="carousel-content">
+                                <div class="carousel-text">
+                                    <h3>Digital Learning Initiative</h3>
+                                    <p>Explore our cutting-edge digital learning platform transforming education for the modern era.</p>
+                                    <p>Date: July 5, 2023</p>
+                                    <a href="#" class="btn btn-primary">Learn More</a>
+                                </div>
+                                <div class="carousel-image">
+                                    <img src="https://picsum.photos/seed/digital-learning/600/300.jpg" alt="Digital Learning">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="carousel-content">
+                                <div class="carousel-text">
+                                    <h3>Student Achievement Showcase</h3>
+                                    <p>Celebrating the outstanding achievements of our students in academics and beyond.</p>
+                                    <p>Date: August 10, 2023</p>
+                                    <a href="#" class="btn btn-primary">Learn More</a>
+                                </div>
+                                <div class="carousel-image">
+                                    <img src="https://picsum.photos/seed/student-achievement/600/300.jpg" alt="Student Achievement">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-controls">
+                        <button class="carousel-dot active" data-slide="0"></button>
+                        <button class="carousel-dot" data-slide="1"></button>
+                        <button class="carousel-dot" data-slide="2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Events Section -->
+        <section id="events" class="events">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Upcoming Events</h2>
+                    <p>Join us for lectures, workshops, exhibitions, and networking opportunities</p>
+                </div>
+                
+                <div class="events-filters">
+                    <button class="filter-btn active" data-filter="all">All Events</button>
+                    <button class="filter-btn" data-filter="lecture">Lectures</button>
+                    <button class="filter-btn" data-filter="workshop">Workshops</button>
+                    <button class="filter-btn" data-filter="exhibition">Exhibitions</button>
+                    <button class="filter-btn" data-filter="conference">Conferences</button>
+                </div>
+                
+                <div class="events-container" id="events-container">
+                    <!-- Events will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Projects</h2>
+                    <p>Explore innovative educational projects from our students and faculty</p>
+                </div>
+                
+                <div class="projects-controls">
+                    <div class="projects-filters">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="research">Research</button>
+                        <button class="filter-btn" data-filter="student">Student</button>
+                        <button class="filter-btn" data-filter="faculty">Faculty</button>
+                        <button class="filter-btn" data-filter="collaboration">Collaboration</button>
+                    </div>
+                    
+                    <div class="projects-sort">
+                        <label for="sort-select">Sort by:</label>
+                        <select id="sort-select" class="form-input" style="width: auto;">
+                            <option value="latest">Latest</option>
+                            <option value="popular">Popular</option>
+                            <option value="alphabetical">Alphabetical</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Projects will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Team Section -->
+        <section id="team" class="team">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Meet Our Team</h2>
+                    <p>Get to know the talented individuals who make our education department exceptional</p>
+                </div>
+                
+                <div class="team-filters">
+                    <button class="filter-btn active" data-filter="all">All Members</button>
+                    <button class="filter-btn" data-filter="faculty">Faculty</button>
+                    <button class="filter-btn" data-filter="staff">Staff</button>
+                    <button class="filter-btn" data-filter="researcher">Researchers</button>
+                </div>
+                
+                <div class="team-grid" id="team-grid">
+                    <!-- Team members will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p>Reach out to us with questions, feedback, or collaboration opportunities</p>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h3>Location</h3>
+                                <p>Education Department Building<br>123 University Avenue<br>Campus City, 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>aaysuhpatel2610@gmail.com<br>info@education.edu</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h3>Phone</h3>
+                                <p>Main Office: 7359258995<br>Department Hotline: 7359258995</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div class="contact-details">
+                                <h3>Office Hours</h3>
+                                <p>Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday: 10:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Send Us a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" id="name" name="name" class="form-input" required>
+                                <div class="form-error" id="name-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                                <div class="form-error" id="email-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" id="subject" name="subject" class="form-input" required>
+                                <div class="form-error" id="subject-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-textarea" required></textarea>
+                                <div class="form-error" id="message-error"></div>
+                            </div>
+                            
+                            <div class="honeypot">
+                                <label for="website">Website</label>
+                                <input type="text" id="website" name="website">
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Education Department</h3>
+                    <p>Dedicated to excellence in education, innovation in teaching, and empowering the next generation of learners.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="Twitter">t</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="Instagram">ig</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#events" class="footer-link">Events</a>
+                        <a href="#projects" class="footer-link">Projects</a>
+                        <a href="#team" class="footer-link">Team</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Department Website</a>
+                        <a href="#" class="footer-link">Academic Calendar</a>
+                        <a href="#" class="footer-link">Research Portal</a>
+                        <a href="#" class="footer-link">Accessibility</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates on upcoming events and educational initiatives.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2023 Education Department. All rights reserved.
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Use</a>
+                    <a href="#" class="footer-link">Accessibility Statement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Modals -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="project-modal-title">Project Title</h2>
+                <button class="modal-close" id="close-project-modal" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body" id="project-modal-body">
+                <!-- Project details will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal" id="team-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="team-modal-title">Team Member</h2>
+                <button class="modal-close" id="close-team-modal" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body" id="team-modal-body">
+                <!-- Team member details will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal" id="event-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="event-modal-title">Event Details</h2>
+                <button class="modal-close" id="close-event-modal" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body" id="event-modal-body">
+                <!-- Event details will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Sample data with education theme
+        const eventsData = [
+            {
+                id: 1,
+                title: "Annual Education Symposium",
+                date: "2023-06-15",
+                time: "9:00 AM - 5:00 PM",
+                location: "Main Auditorium",
+                type: "conference",
+                description: "Join us for our flagship event showcasing innovative teaching methods and educational research from our faculty and students.",
+                image: "https://picsum.photos/seed/education-conference/400/300.jpg",
+                tags: ["education", "research", "teaching"],
+                agenda: [
+                    { time: "9:00 AM", title: "Registration & Coffee" },
+                    { time: "10:00 AM", title: "Opening Keynote: Future of Education" },
+                    { time: "11:30 AM", title: "Teaching Methodologies Presentations" },
+                    { time: "1:00 PM", title: "Lunch Break" },
+                    { time: "2:30 PM", title: "Student Achievement Showcase" },
+                    { time: "4:00 PM", title: "Awards & Recognition Ceremony" }
+                ],
+                speakers: [
+                    { name: "Mr. Manan", title: "Education Director", photo: "https://picsum.photos/seed/manan/100/100.jpg" },
+                    { name: "Mr. Aayush", title: "Lead Educator", photo: "https://picsum.photos/seed/aayush/100/100.jpg" },
+                    { name: "Mr. Jenish", title: "Research Coordinator", photo: "https://picsum.photos/seed/jenish/100/100.jpg" }
+                ],
+                resources: [
+                    { name: "Event Program", link: "#" },
+                    { name: "Research Abstracts", link: "#" },
+                    { name: "Registration Form", link: "#" }
+                ]
+            },
+            {
+                id: 2,
+                title: "Digital Learning Workshop",
+                date: "2023-06-20",
+                time: "2:00 PM - 6:00 PM",
+                location: "Computer Lab",
+                type: "workshop",
+                description: "Hands-on workshop exploring the latest digital tools and technologies transforming modern education.",
+                image: "https://picsum.photos/seed/digital-workshop/400/300.jpg",
+                tags: ["digital", "technology", "hands-on"],
+                agenda: [
+                    { time: "2:00 PM", title: "Introduction to Digital Learning" },
+                    { time: "3:00 PM", title: "Interactive Learning Platforms" },
+                    { time: "4:00 PM", title: "Break" },
+                    { time: "4:15 PM", title: "Practical Implementation" },
+                    { time: "5:30 PM", title: "Q&A and Discussion" }
+                ],
+                speakers: [
+                    { name: "Mr. Aayush", title: "Tech Education Specialist", photo: "https://picsum.photos/seed/aayush/100/100.jpg" },
+                    { name: "Mr. Jenish", title: "Digital Learning Expert", photo: "https://picsum.photos/seed/jenish/100/100.jpg" }
+                ],
+                resources: [
+                    { name: "Workshop Materials", link: "#" },
+                    { name: "Registration", link: "#" }
+                ]
+            },
+            {
+                id: 3,
+                title: "Guest Lecture: Modern Pedagogy",
+                date: "2023-06-25",
+                time: "6:00 PM - 7:30 PM",
+                location: "Lecture Hall A",
+                type: "lecture",
+                description: "Renowned education expert shares insights on modern teaching methodologies and student engagement strategies.",
+                image: "https://picsum.photos/seed/pedagogy-lecture/400/300.jpg",
+                tags: ["lecture", "pedagogy", "teaching"],
+                agenda: [
+                    { time: "6:00 PM", title: "Introduction" },
+                    { time: "6:15 PM", title: "Main Lecture: Modern Teaching Approaches" },
+                    { time: "7:00 PM", title: "Interactive Q&A Session" }
+                ],
+                speakers: [
+                    { name: "Mr. Manan", title: "Guest Speaker", photo: "https://picsum.photos/seed/manan/100/100.jpg" }
+                ],
+                resources: [
+                    { name: "Lecture Notes", link: "#" },
+                    { name: "Speaker Bio", link: "#" }
+                ]
+            },
+            {
+                id: 4,
+                title: "Student Art & Science Exhibition",
+                date: "2023-07-01",
+                time: "10:00 AM - 8:00 PM",
+                location: "Gallery Space",
+                type: "exhibition",
+                description: "Showcasing the creative and scientific projects of our talented students across various disciplines.",
+                image: "https://picsum.photos/seed/student-exhibition/400/300.jpg",
+                tags: ["student", "art", "science", "creativity"],
+                agenda: [
+                    { time: "10:00 AM", title: "Exhibition Opens" },
+                    { time: "2:00 PM", title: "Student Presentations" },
+                    { time: "5:00 PM", title: "Awards Ceremony" }
+                ],
+                speakers: [
+                    { name: "Mr. Jenish", title: "Exhibition Coordinator", photo: "https://picsum.photos/seed/jenish/100/100.jpg" },
+                    { name: "Student Representatives", title: "Exhibitors", photo: "https://picsum.photos/seed/students/100/100.jpg" }
+                ],
+                resources: [
+                    { name: "Exhibition Catalog", link: "#" },
+                    { name: "Project Details", link: "#" }
+                ]
+            },
+            {
+                id: 5,
+                title: "Education Networking Night",
+                date: "2023-07-10",
+                time: "5:30 PM - 8:30 PM",
+                location: "Conference Center",
+                type: "conference",
+                description: "Connect with education professionals and explore career opportunities in the education sector.",
+                image: "https://picsum.photos/seed/education-networking/400/300.jpg",
+                tags: ["networking", "career", "education"],
+                agenda: [
+                    { time: "5:30 PM", title: "Registration & Welcome" },
+                    { time: "6:00 PM", title: "Education Industry Panel" },
+                    { time: "7:00 PM", title: "Networking Session" }
+                ],
+                speakers: [
+                    { name: "Mr. Manan", title: "Department Head", photo: "https://picsum.photos/seed/manan/100/100.jpg" },
+                    { name: "Mr. Aayush", title: "Career Counselor", photo: "https://picsum.photos/seed/aayush/100/100.jpg" }
+                ],
+                resources: [
+                    { name: "Attendee List", link: "#" },
+                    { name: "Registration", link: "#" }
+                ]
+            }
+        ];
+        
+        const projectsData = [
+            {
+                id: 1,
+                title: "Interactive Learning Platform",
+                description: "A comprehensive digital platform designed to enhance student engagement through interactive lessons and real-time feedback.",
+                image: "https://picsum.photos/seed/learning-platform/400/300.jpg",
+                category: "student",
+                year: 2023,
+                tags: ["education", "technology", "interactive"],
+                team: ["Mr. Manan", "Mr. Aayush", "Student Developers"],
+                technologies: ["React", "Node.js", "MongoDB", "WebRTC"],
+                gallery: [
+                    "https://picsum.photos/seed/platform1/400/300.jpg",
+                    "https://picsum.photos/seed/platform2/400/300.jpg",
+                    "https://picsum.photos/seed/platform3/400/300.jpg"
+                ],
+                link: "#",
+                repo: "#"
+            },
+            {
+                id: 2,
+                title: "AI-Powered Assessment System",
+                description: "Developing intelligent assessment tools that provide personalized feedback and adaptive learning paths for students.",
+                image: "https://picsum.photos/seed/ai-assessment/400/300.jpg",
+                category: "research",
+                year: 2023,
+                tags: ["AI", "assessment", "personalized learning"],
+                team: ["Mr. Jenish", "Research Team"],
+                technologies: ["Python", "TensorFlow", "Machine Learning", "Data Analytics"],
+                gallery: [
+                    "https://picsum.photos/seed/ai1/400/300.jpg",
+                    "https://picsum.photos/seed/ai2/400/300.jpg",
+                    "https://picsum.photos/seed/ai3/400/300.jpg"
+                ],
+                link: "#",
+                repo: "#"
+            },
+            {
+                id: 3,
+                title: "Virtual Science Laboratory",
+                description: "Student-created virtual lab environment enabling safe and accessible science experiments for remote learning.",
+                image: "https://picsum.photos/seed/virtual-lab/400/300.jpg",
+                category: "student",
+                year: 2023,
+                tags: ["VR", "science", "education", "virtual"],
+                team: ["Student Development Team", "Mr. Aayush"],
+                technologies: ["Unity", "VR", "3D Modeling", "WebGL"],
+                gallery: [
+                    "https://picsum.photos/seed/vr1/400/300.jpg",
+                    "https://picsum.photos/seed/vr2/400/300.jpg",
+                    "https://picsum.photos/seed/vr3/400/300.jpg"
+                ],
+                link: "#",
+                repo: "#"
+            },
+            {
+                id: 4,
+                title: "Cultural Education Initiative",
+                description: "Digital preservation and sharing of cultural heritage through interactive educational content and virtual tours.",
+                image: "https://picsum.photos/seed/cultural-education/400/300.jpg",
+                category: "faculty",
+                year: 2022,
+                tags: ["culture", "heritage", "digital preservation"],
+                team: ["Mr. Manan", "Cultural Studies Team"],
+                technologies: ["360° Video", "Interactive Maps", "Digital Archives"],
+                gallery: [
+                    "https://picsum.photos/seed/culture1/400/300.jpg",
+                    "https://picsum.photos/seed/culture2/400/300.jpg",
+                    "https://picsum.photos/seed/culture3/400/300.jpg"
+                ],
+                link: "#",
+                repo: "#"
+            },
+            {
+                id: 5,
+                title: "Community Literacy Program",
+                description: "Collaborative project with local communities to improve literacy rates through innovative teaching methods.",
+                image: "https://picsum.photos/seed/literacy-program/400/300.jpg",
+                category: "collaboration",
+                year: 2023,
+                tags: ["literacy", "community", "social impact"],
+                team: ["Mr. Jenish", "Community Partners", "Volunteers"],
+                technologies: ["Mobile Apps", "Offline Learning", "Progress Tracking"],
+                gallery: [
+                    "https://picsum.photos/seed/literacy1/400/300.jpg",
+                    "https://picsum.photos/seed/literacy2/400/300.jpg",
+                    "https://picsum.photos/seed/literacy3/400/300.jpg"
+                ],
+                link: "#",
+                repo: "#"
+            },
+            {
+                id: 6,
+                title: "Gamified Mathematics Learning",
+                description: "Innovative approach to teaching mathematics through engaging games and interactive challenges.",
+                image: "https://picsum.photos/seed/math-games/400/300.jpg",
+                category: "research",
+                year: 2023,
+                tags: ["mathematics", "gamification", "education"],
+                team: ["Mr. Aayush", "Education Researchers"],
+                technologies: ["Game Development", "Educational Psychology", "Data Analytics"],
+                gallery: [
+                    "https://picsum.photos/seed/math1/400/300.jpg",
+                    "https://picsum.photos/seed/math2/400/300.jpg",
+                    "https://picsum.photos/seed/math3/400/300.jpg"
+                ],
+                link: "#",
+                repo: "#"
+            }
+        ];
+        
+        const teamData = [
+            {
+                id: 1,
+                name: "Mr. Manan",
+                role: "Education Director",
+                category: "faculty",
+                bio: "Mr. Manan leads our education department with over 15 years of experience in educational administration and curriculum development. He is passionate about innovative teaching methodologies and has spearheaded numerous successful educational initiatives.",
+                photo: "https://picsum.photos/seed/manan/400/400.jpg",
+                email: "aaysuhpatel2610@gmail.com",
+                phone: "7359258995",
+                social: {
+                    linkedin: "#",
+                    twitter: "#"
+                },
+                publications: [
+                    { title: "Modern Education in the Digital Age", authors: "Manan, M., Education Review" },
+                    { title: "Student-Centered Learning Approaches", authors: "Manan, M., Journal of Education" },
+                    { title: "Leadership in Educational Institutions", authors: "Manan, M., Academic Leadership Quarterly" }
+                ]
+            },
+            {
+                id: 2,
+                name: "Mr. Aayush",
+                role: "Lead Educator",
+                category: "faculty",
+                bio: "Mr. Aayush specializes in educational technology and innovative teaching methods. With expertise in digital learning platforms and student engagement strategies, he has transformed traditional classrooms into dynamic learning environments.",
+                photo: "https://picsum.photos/seed/aayush/400/400.jpg",
+                email: "aaysuhpatel2610@gmail.com",
+                phone: "7359258995",
+                social: {
+                    linkedin: "#",
+                    twitter: "#"
+                },
+                publications: [
+                    { title: "Digital Transformation in Education", authors: "Aayush, P., TechEd Journal" },
+                    { title: "Interactive Learning Technologies", authors: "Aayush, P., Education Technology Review" }
+                ]
+            },
+            {
+                id: 3,
+                name: "Mr. Jenish",
+                role: "Research Coordinator",
+                category: "researcher",
+                bio: "Mr. Jenish coordinates research initiatives and educational studies within our department. His work focuses on educational psychology, learning outcomes assessment, and evidence-based teaching practices.",
+                photo: "https://picsum.photos/seed/jenish/400/400.jpg",
+                email: "aaysuhpatel2610@gmail.com",
+                phone: "7359258995",
+                social: {
+                    linkedin: "#",
+                    twitter: "#"
+                },
+                publications: [
+                    { title: "Educational Research Methodologies", authors: "Jenish, K., Research in Education" },
+                    { title: "Measuring Learning Outcomes", authors: "Jenish, K., Assessment Journal" },
+                    { title: "Data-Driven Educational Decisions", authors: "Jenish, K., Education Analytics" }
+                ]
+            }
+        ];
+        
+        // DOM elements
+        const themeToggle = document.getElementById('theme-toggle');
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const eventsContainer = document.getElementById('events-container');
+        const projectsGrid = document.getElementById('projects-grid');
+        const teamGrid = document.getElementById('team-grid');
+        const contactForm = document.getElementById('contact-form');
+        const newsletterForm = document.getElementById('newsletter-form');
+        const sortSelect = document.getElementById('sort-select');
+        
+        // Modals
+        const projectModal = document.getElementById('project-modal');
+        const teamModal = document.getElementById('team-modal');
+        const eventModal = document.getElementById('event-modal');
+        const closeProjectModal = document.getElementById('close-project-modal');
+        const closeTeamModal = document.getElementById('close-team-modal');
+        const closeEventModal = document.getElementById('close-event-modal');
+        
+        // Carousel
+        const carouselContainer = document.getElementById('carousel-container');
+        const carouselDots = document.querySelectorAll('.carousel-dot');
+        let currentSlide = 0;
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check for saved theme preference
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+                updateThemeToggle(savedTheme);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                updateThemeToggle('dark');
+            }
+            
+            // Load content
+            renderEvents('all');
+            renderProjects('all');
+            renderTeam('all');
+            
+            // Setup event listeners
+            setupEventListeners();
+            
+            // Start carousel
+            startCarousel();
+        });
+        
+        // Theme toggle
+        function updateThemeToggle(theme) {
+            const themeIcon = document.querySelector('.theme-icon');
+            themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+        }
+        
+        themeToggle.addEventListener('click', function() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeToggle(newTheme);
+        });
+        
+        // Mobile menu toggle
+        mobileMenuToggle.addEventListener('click', function() {
+            const nav = document.querySelector('.nav');
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+        });
+        
+        // Navigation active state
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                navLinks.forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+        
+        // Setup event listeners
+        function setupEventListeners() {
+            // Event filters
+            const eventFilters = document.querySelectorAll('.events-filters .filter-btn');
+            eventFilters.forEach(filter => {
+                filter.addEventListener('click', function() {
+                    eventFilters.forEach(f => f.classList.remove('active'));
+                    this.classList.add('active');
+                    renderEvents(this.dataset.filter);
+                });
+            });
+            
+            // Project filters
+            const projectFilters = document.querySelectorAll('.projects-filters .filter-btn');
+            projectFilters.forEach(filter => {
+                filter.addEventListener('click', function() {
+                    projectFilters.forEach(f => f.classList.remove('active'));
+                    this.classList.add('active');
+                    renderProjects(this.dataset.filter);
+                });
+            });
+            
+            // Project sort
+            sortSelect.addEventListener('change', function() {
+                renderProjects(document.querySelector('.projects-filters .filter-btn.active').dataset.filter, this.value);
+            });
+            
+            // Team filters
+            const teamFilters = document.querySelectorAll('.team-filters .filter-btn');
+            teamFilters.forEach(filter => {
+                filter.addEventListener('click', function() {
+                    teamFilters.forEach(f => f.classList.remove('active'));
+                    this.classList.add('active');
+                    renderTeam(this.dataset.filter);
+                });
+            });
+            
+            // Carousel dots
+            carouselDots.forEach(dot => {
+                dot.addEventListener('click', function() {
+                    currentSlide = parseInt(this.dataset.slide);
+                    showSlide(currentSlide);
+                    resetCarouselInterval();
+                });
+            });
+            
+            // Modal close buttons
+            closeProjectModal.addEventListener('click', function() {
+                projectModal.classList.remove('active');
+            });
+            
+            closeTeamModal.addEventListener('click', function() {
+                teamModal.classList.remove('active');
+            });
+            
+            closeEventModal.addEventListener('click', function() {
+                eventModal.classList.remove('active');
+            });
+            
+            // Close modals when clicking outside
+            window.addEventListener('click', function(e) {
+                if (e.target === projectModal) {
+                    projectModal.classList.remove('active');
+                }
+                if (e.target === teamModal) {
+                    teamModal.classList.remove('active');
+                }
+                if (e.target === eventModal) {
+                    eventModal.classList.remove('active');
+                }
+            });
+            
+            // Contact form submission
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Clear previous errors
+                document.querySelectorAll('.form-error').forEach(error => {
+                    error.textContent = '';
+                });
+                
+                // Validate form
+                let isValid = true;
+                
+                if (!document.getElementById('name').value.trim()) {
+                    document.getElementById('name-error').textContent = 'Please enter your name';
+                    isValid = false;
+                }
+                
+                if (!document.getElementById('email').value.trim() || !isValidEmail(document.getElementById('email').value)) {
+                    document.getElementById('email-error').textContent = 'Please enter a valid email address';
+                    isValid = false;
+                }
+                
+                if (!document.getElementById('subject').value.trim()) {
+                    document.getElementById('subject-error').textContent = 'Please enter a subject';
+                    isValid = false;
+                }
+                
+                if (!document.getElementById('message').value.trim()) {
+                    document.getElementById('message-error').textContent = 'Please enter your message';
+                    isValid = false;
+                }
+                
+                // Check honeypot
+                if (document.getElementById('website').value) {
+                    // This is likely a bot, don't submit
+                    return;
+                }
+                
+                if (isValid) {
+                    // Show success message
+                    const formContainer = contactForm.parentElement;
+                    formContainer.innerHTML = `
+                        <div class="success-message">
+                            <h3>Thank You!</h3>
+                            <p>Your message has been sent successfully. We'll get back to you soon at aaysuhpatel2610@gmail.com or call you at 7359258995.</p>
+                            <button class="btn btn-primary" id="reset-form">Send Another Message</button>
+                        </div>
+                    `;
+                    
+                    document.getElementById('reset-form').addEventListener('click', function() {
+                        location.reload();
+                    });
+                }
+            });
+            
+            // Newsletter form submission
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const email = this.querySelector('.newsletter-input').value;
+                
+                if (isValidEmail(email)) {
+                    // Show success message
+                    this.innerHTML = `
+                        <div class="success-message">
+                            <p>Thank you for subscribing! We'll send updates to aaysuhpatel2610@gmail.com</p>
+                        </div>
+                    `;
+                } else {
+                    // Show error
+                    this.querySelector('.newsletter-input').style.borderColor = 'var(--error-color)';
+                }
+            });
+        }
+        
+        // Email validation helper
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+        
+        // Render events
+        function renderEvents(filter) {
+            const filteredEvents = filter === 'all' 
+                ? eventsData 
+                : eventsData.filter(event => event.type === filter);
+            
+            eventsContainer.innerHTML = '';
+            
+            filteredEvents.forEach(event => {
+                const eventCard = document.createElement('div');
+                eventCard.className = 'event-card';
+                eventCard.innerHTML = `
+                    <div class="event-image">
+                        <img src="${event.image}" alt="${event.title}" loading="lazy">
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            📅 ${formatDate(event.date)} | 🕐 ${event.time}
+                        </div>
+                        <h3 class="event-title">${event.title}</h3>
+                        <p class="event-description">${event.description}</p>
+                        <div class="event-footer">
+                            <div class="event-tags">
+                                ${event.tags.map(tag => `<span class="badge">${tag}</span>`).join('')}
+                            </div>
+                            <button class="btn btn-primary btn-sm" data-event-id="${event.id}">View Details</button>
+                        </div>
+                    </div>
+                `;
+                
+                eventsContainer.appendChild(eventCard);
+            });
+            
+            // Add event listeners to view details buttons
+            document.querySelectorAll('[data-event-id]').forEach(button => {
+                button.addEventListener('click', function() {
+                    const eventId = parseInt(this.dataset.eventId);
+                    const event = eventsData.find(e => e.id === eventId);
+                    showEventModal(event);
+                });
+            });
+        }
+        
+        // Render projects
+        function renderProjects(filter, sort = 'latest') {
+            let filteredProjects = filter === 'all' 
+                ? projectsData 
+                : projectsData.filter(project => project.category === filter);
+            
+            // Sort projects
+            switch(sort) {
+                case 'alphabetical':
+                    filteredProjects.sort((a, b) => a.title.localeCompare(b.title));
+                    break;
+                case 'popular':
+                    // In a real app, this would be based on actual popularity metrics
+                    filteredProjects.sort((a, b) => b.id - a.id);
+                    break;
+                case 'latest':
+                default:
+                    filteredProjects.sort((a, b) => b.year - a.year || b.id - a.id);
+            }
+            
+            projectsGrid.innerHTML = '';
+            
+            filteredProjects.forEach(project => {
+                const projectCard = document.createElement('div');
+                projectCard.className = 'project-card';
+                projectCard.innerHTML = `
+                    <div class="project-image">
+                        <img src="${project.image}" alt="${project.title}" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">${project.title}</h3>
+                        <p class="project-description">${project.description}</p>
+                        <div class="project-footer">
+                            <div class="project-tags">
+                                ${project.tags.map(tag => `<span class="badge">${tag}</span>`).join('')}
+                            </div>
+                            <button class="btn btn-primary btn-sm" data-project-id="${project.id}">View Details</button>
+                        </div>
+                    </div>
+                `;
+                
+                projectsGrid.appendChild(projectCard);
+            });
+            
+            // Add event listeners to view details buttons
+            document.querySelectorAll('[data-project-id]').forEach(button => {
+                button.addEventListener('click', function() {
+                    const projectId = parseInt(this.dataset.projectId);
+                    const project = projectsData.find(p => p.id === projectId);
+                    showProjectModal(project);
+                });
+            });
+        }
+        
+        // Render team
+        function renderTeam(filter) {
+            const filteredTeam = filter === 'all' 
+                ? teamData 
+                : teamData.filter(member => member.category === filter);
+            
+            teamGrid.innerHTML = '';
+            
+            filteredTeam.forEach(member => {
+                const teamMember = document.createElement('div');
+                teamMember.className = 'team-member';
+                teamMember.innerHTML = `
+                    <div class="member-photo">
+                        <img src="${member.photo}" alt="${member.name}" loading="lazy">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">${member.name}</h3>
+                        <p class="member-role">${member.role}</p>
+                        <p class="member-bio">${member.bio}</p>
+                    </div>
+                `;
+                
+                teamGrid.appendChild(teamMember);
+            });
+            
+            // Add event listeners to team members
+            document.querySelectorAll('.team-member').forEach(member => {
+                member.addEventListener('click', function() {
+                    const memberName = this.querySelector('.member-name').textContent;
+                    const memberData = teamData.find(m => m.name === memberName);
+                    showTeamModal(memberData);
+                });
+            });
+        }
+        
+        // Show project modal
+        function showProjectModal(project) {
+            document.getElementById('project-modal-title').textContent = project.title;
+            
+            const modalBody = document.getElementById('project-modal-body');
+            modalBody.innerHTML = `
+                <div class="project-detail">
+                    <div class="project-gallery">
+                        ${project.gallery.map(img => `
+                            <div class="gallery-item">
+                                <img src="${img}" alt="${project.title}" loading="lazy">
+                            </div>
+                        `).join('')}
+                    </div>
+                    
+                    <div class="project-info">
+                        <p>${project.description}</p>
+                        
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                📅 Year: ${project.year}
+                            </div>
+                            <div class="meta-item">
+                                🏷️ Category: ${project.category}
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4>Technologies</h4>
+                            <div class="project-tags">
+                                ${project.technologies.map(tech => `<span class="badge badge-primary">${tech}</span>`).join('')}
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4>Team</h4>
+                            <div class="project-team">
+                                ${project.team.map(member => `
+                                    <div class="team-member-small">
+                                        <img src="https://picsum.photos/seed/${member}/40/40.jpg" alt="${member}">
+                                        <span>${member}</span>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4>Links</h4>
+                            <div class="project-links">
+                                <a href="${project.link}" class="btn btn-primary" target="_blank">View Project</a>
+                                <a href="${project.repo}" class="btn btn-outline" target="_blank">GitHub Repository</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            projectModal.classList.add('active');
+        }
+        
+        // Show team modal
+        function showTeamModal(member) {
+            document.getElementById('team-modal-title').textContent = member.name;
+            
+            const modalBody = document.getElementById('team-modal-body');
+            modalBody.innerHTML = `
+                <div class="member-detail">
+                    <div class="member-photo-large">
+                        <img src="${member.photo}" alt="${member.name}" loading="lazy">
+                    </div>
+                    
+                    <div class="member-info-detail">
+                        <h3>${member.role}</h3>
+                        
+                        <p class="member-bio-full">${member.bio}</p>
+                        
+                        <div class="member-contact">
+                            <div class="contact-method">
+                                📧 <a href="mailto:${member.email}">${member.email}</a>
+                            </div>
+                            <div class="contact-method">
+                                📞 <a href="tel:${member.phone}">${member.phone}</a>
+                            </div>
+                        </div>
+                        
+                        <div class="member-social">
+                            <a href="${member.social.linkedin}" target="_blank" aria-label="LinkedIn">in</a>
+                            <a href="${member.social.twitter}" target="_blank" aria-label="Twitter">t</a>
+                        </div>
+                        
+                        <div class="member-publications">
+                            <h4>Selected Publications</h4>
+                            <div class="publication-list">
+                                ${member.publications.map(pub => `
+                                    <div class="publication-item">
+                                        <div class="publication-title">${pub.title}</div>
+                                        <div class="publication-authors">${pub.authors}</div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            teamModal.classList.add('active');
+        }
+        
+        // Show event modal
+        function showEventModal(event) {
+            document.getElementById('event-modal-title').textContent = event.title;
+            
+            const modalBody = document.getElementById('event-modal-body');
+            modalBody.innerHTML = `
+                <div class="event-detail">
+                    <div class="event-header">
+                        <div class="event-image-large">
+                            <img src="${event.image}" alt="${event.title}" loading="lazy">
+                        </div>
+                        
+                        <div class="event-info">
+                            <div class="event-datetime">
+                                📅 ${formatDate(event.date)}
+                            </div>
+                            <div class="event-datetime">
+                                🕐 ${event.time}
+                            </div>
+                            <div class="event-location">
+                                📍 ${event.location}
+                            </div>
+                            
+                            <div class="event-tags">
+                                ${event.tags.map(tag => `<span class="badge badge-primary">${tag}</span>`).join('')}
+                            </div>
+                            
+                            <a href="#" class="btn btn-primary">Register Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="event-description-full">
+                        <h3>About This Event</h3>
+                        <p>${event.description}</p>
+                    </div>
+                    
+                    <div class="event-agenda">
+                        <h3>Agenda</h3>
+                        <div class="agenda-list">
+                            ${event.agenda.map(item => `
+                                <div class="agenda-item">
+                                    <div class="agenda-time">${item.time}</div>
+                                    <div class="agenda-title">${item.title}</div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                    
+                    <div class="event-speakers">
+                        <h3>Speakers</h3>
+                        <div class="speakers-grid">
+                            ${event.speakers.map(speaker => `
+                                <div class="speaker-card">
+                                    <div class="speaker-photo">
+                                        <img src="${speaker.photo}" alt="${speaker.name}" loading="lazy">
+                                    </div>
+                                    <div class="speaker-info">
+                                        <div class="speaker-name">${speaker.name}</div>
+                                        <div class="speaker-title">${speaker.title}</div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                    
+                    <div class="event-resources">
+                        <h3>Resources</h3>
+                        <div class="resources-list">
+                            ${event.resources.map(resource => `
+                                <a href="${resource.link}" class="resource-item">
+                                    📄 ${resource.name}
+                                </a>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            eventModal.classList.add('active');
+        }
+        
+        // Format date helper
+        function formatDate(dateString) {
+            const options = { year: 'numeric', month: 'long', day: 'numeric' };
+            return new Date(dateString).toLocaleDateString(undefined, options);
+        }
+        
+        // Carousel functions
+        function showSlide(index) {
+            carouselContainer.style.transform = `translateX(-${index * 100}%)`;
+            
+            carouselDots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+        }
+        
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % carouselDots.length;
+            showSlide(currentSlide);
+        }
+        
+        let carouselInterval;
+        
+        function startCarousel() {
+            carouselInterval = setInterval(nextSlide, 5000);
+        }
+        
+        function resetCarouselInterval() {
+            clearInterval(carouselInterval);
+            startCarousel();
+        }
+        
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        // Observe sections for animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
